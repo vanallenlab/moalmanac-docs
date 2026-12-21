@@ -3,6 +3,7 @@ title: Database release
 date: 2026-12-21
 categories:
 - Database
+- Release
 slug: 2026-12-21-database-release
 ---
 

@@ -3,6 +3,7 @@ title: Updated license, terms of use, disclaimer, and privacy policy
 date: 2026-11-05
 categories:
 - Announcement
+- Database
 slug: 2026-11-05-license-update
 ---
 
