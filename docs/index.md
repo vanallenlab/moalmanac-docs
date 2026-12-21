@@ -13,6 +13,6 @@ This site documents each part of the project:
 
 To cite the Molecular Oncology Almanac or a specific database release, see [Citation](about/citation.md).
 
-!!! warning "For research use only"
+!!! warning
 
     This database and software have not been validated for diagnostic or clinical use. See the [Disclaimer](about/disclaimer.md) and the [Terms of use](about/terms-of-use.md).
