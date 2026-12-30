@@ -55,6 +55,13 @@ source activate venv/bin/activate
 pip install -r requirements.txt
 ```
 
+[requirements.txt](requirements.txt) has only what the site build needs. To also run [utils/plot_database_size.py](utils/plot_database_size.py) or [utils/screenshot_post_preview.py](utils/screenshot_post_preview.py), install [requirements-dev.txt](requirements-dev.txt), which includes it, and then the Chromium browser used for screenshots:
+
+```bash
+pip install -r requirements-dev.txt
+python -m playwright install chromium
+```
+
 ## Development
 
 The reference pages and the algorithm pages come from the submodules, so generate them before building or previewing the site:

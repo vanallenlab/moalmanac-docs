@@ -17,11 +17,11 @@ there first, or pass another checkout with `--db-path`. The `external/db`
 submodule cannot be used, because it is shallow and does not have the tags of
 earlier releases.
 
-This needs matplotlib and pandas, which are not part of requirements.txt because
-the site build does not use them. Install them once into the environment that
-runs this script:
+This needs matplotlib and pandas, which are listed in requirements-dev.txt rather
+than requirements.txt because the site build does not use them. Install them once
+into the environment that runs this script:
 
-    python -m pip install matplotlib pandas
+    python -m pip install -r requirements-dev.txt
 """
 
 import argparse

@@ -18,11 +18,12 @@ images are written to social/, which is ignored by git:
 Posts can be given by slug or by path, and several can be given at once. Use
 `--no-build` to reuse the existing site/ directory.
 
-This needs Playwright and its Chromium browser, which are not part of
-requirements.txt because the site build does not use them. Install them once
-into the same environment as zensical:
+This needs Playwright, which is listed in requirements-dev.txt rather than
+requirements.txt because the site build does not use it, and its Chromium
+browser, which pip does not install. Install them once into the same environment
+as zensical:
 
-    python -m pip install playwright
+    python -m pip install -r requirements-dev.txt
     python -m playwright install chromium
 """
 
