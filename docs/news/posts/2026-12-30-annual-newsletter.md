@@ -8,15 +8,13 @@ slug: 2026-12-30-annual-newsletter
 
 Happy holidays from the Molecular Oncology Almanac team! Thank you all for the support throughout the year. Much of what we set in motion last year has now launched. Here, we'll share a recap of what we have done and where we are going.
 
-## In this newsletter
+In this newsletter:
 
 - License updates
 - Changes to our web presence (new browser, API, and docs)
 - Database updates
 - Algorithm updates
 - What’s next for 2027?
-
-<!-- more -->
 
 ## License updates
 

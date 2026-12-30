@@ -10,7 +10,7 @@ Happy holidays from the Molecular Oncology Almanac team!
 
 Thank you all for the support throughout the year! In this first newsletter, we wanted to share a recap of highlights from throughout the year. While we do not yet have a standard operating procedure of how frequently we will share updates through this mailing list, we promise to not spam you.
 
-## In this newsletter
+In this newsletter:
 
 - Database updates
 - Algorithm updates
