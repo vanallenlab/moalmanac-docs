@@ -8,14 +8,14 @@ slug: 2025-12-29-annual-newsletter
 
 Happy holidays from the Molecular Oncology Almanac team! Thank you all for the support throughout the year. This was a _huge_ year for development. Here, we'll share a recap of what we have done and where we are going.
 
-<!-- more -->
-
 ## In this newsletter
 
 - Database updates
 - Algorithm updates
 - Changes to our web presence
 - What's next for 2026?
+
+<!-- more -->
 
 ## Database updates
 
