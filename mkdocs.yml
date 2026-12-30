@@ -31,6 +31,7 @@ plugins:
 
 markdown_extensions:
   - admonition
+  - attr_list
   - footnotes
   - tables
   - toc:

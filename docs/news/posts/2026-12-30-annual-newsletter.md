@@ -16,6 +16,8 @@ In this newsletter:
 - Algorithm updates
 - What’s next for 2027?
 
+<!-- more -->
+
 ## License updates
 
 Our database is [now available under the Creative Commons Attribution 4.0 International License](2026-11-05-license-update.md) (CC BY 4.0). It was previously released under the Open Database License, which required derived databases to be shared under the same license. CC BY 4.0 permits any use, including commercial use, so long as appropriate credit is given. Our software remains licensed under GPL v2.
@@ -24,7 +26,7 @@ We also rewrote our [terms of use](../../about/terms-of-use.md), [disclaimer](..
 
 ## Changes to our web presence
 
-[moalmanac.org](https://moalmanac.org) now [points to our new browser](2026-11-05-new-websites.md) and database schema, a little later than the March date that we had hoped for last year. Since last year, the browser and API have gained search, [a view of contributions](https://moalmanac.org/contributions){:target="_blank"}, and [the display of therapy groups](https://moalmanac.org/therapy-groups){:target="_blank"}, among other improvements, and they now run together on a single host. Our regional instances for [Ireland](https://ie.moalmanac.org) and [Canada](https://ca.moalmanac.org) continue alongside the default browser, all backed by [our API](https://api.moalmanac.org).
+[moalmanac.org](https://moalmanac.org) now [points to our new browser](2026-11-05-new-websites.md) and database schema, a little later than the March date that we had hoped for last year. Since last year, the browser and API have gained search, [a view of contributions](https://moalmanac.org/contributions){target="_blank"}, and [the display of therapy groups](https://moalmanac.org/therapy-groups){target="_blank"}, among other improvements, and they now run together on a single host. Our regional instances for [Ireland](https://ie.moalmanac.org) and [Canada](https://ca.moalmanac.org) continue alongside the default browser, all backed by [our API](https://api.moalmanac.org).
 
 We also launched [docs.moalmanac.org](https://docs.moalmanac.org), a single documentation website for the [database](../../database/index.md), [API](../../api/index.md), [browser](../../browser/index.md), and [interpretation algorithm](../../algorithm/index.md). Our news now lives there too, and news.moalmanac.org will be deprecated on December 31st, 2026.
 
